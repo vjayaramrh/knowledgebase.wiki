@@ -3,3 +3,9 @@
 ### Download from https://getfedora.org/en/server/download/
 
 ### Install Fedora --> https://wiki.dlib.indiana.edu/display/VarVideo/Installing+Fedora+23+on+a+VirtualBox+VM
+
+### Install Docker CE --> https://linuxconfig.org/how-to-install-docker-on-fedora-31
+
+### Add an user (e.g OpenShift) --> https://docs.fedoraproject.org/en-US/Fedora/12/html/Deployment_Guide/s2-users-add.html 
+
+### Give newly added user docker administrative privileges --> sudo usermod -aG docker openshift
