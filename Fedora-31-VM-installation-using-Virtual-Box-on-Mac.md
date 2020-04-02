@@ -27,3 +27,7 @@ https://docs.fedoraproject.org/en-US/quick-docs/adding_user_to_sudoers_file/
 
 ### Install pip
 `sudo dnf install python-pip`
+
+### Copy ~/.ssh/openshift-dev.pem and ~/.ssh/openshift-dev.pub to corresponding directory on fedora VM
+
+### Copy ~/.aws directory to ~/.aws directory on fedora VM
