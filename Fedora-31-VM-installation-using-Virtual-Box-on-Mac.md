@@ -10,3 +10,14 @@
 
 ### Give newly added user docker administrative privileges
 ```sudo usermod -aG docker openshift```
+
+### Add the newly created user to sudoers
+https://docs.fedoraproject.org/en-US/quick-docs/adding_user_to_sudoers_file/
+
+### Install and setup GO --> https://echorand.me/posts/golang-setup/
+
+### Install Git
+`sudo dnf install git`
+
+### Generate ssh key and add it to your GitHub repos
+`ssh-keygen`
