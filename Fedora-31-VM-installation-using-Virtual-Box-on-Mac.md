@@ -21,3 +21,6 @@ https://docs.fedoraproject.org/en-US/quick-docs/adding_user_to_sudoers_file/
 
 ### Generate ssh key and add it to your GitHub repos
 `ssh-keygen`
+
+### Install `make` and other development tools
+`sudo dnf install @development-tools`
