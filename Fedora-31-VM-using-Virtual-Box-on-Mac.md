@@ -8,4 +8,5 @@
 
 ### Add an user (e.g OpenShift) --> https://docs.fedoraproject.org/en-US/Fedora/12/html/Deployment_Guide/s2-users-add.html 
 
-### Give newly added user docker administrative privileges --> sudo usermod -aG docker openshift
+### Give newly added user docker administrative privileges
+```sudo usermod -aG docker openshift```
