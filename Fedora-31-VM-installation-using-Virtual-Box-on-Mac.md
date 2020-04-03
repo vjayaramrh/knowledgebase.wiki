@@ -14,6 +14,16 @@
 ### Add the newly created user to sudoers
 https://docs.fedoraproject.org/en-US/quick-docs/adding_user_to_sudoers_file/
 
+### as root: enable sudo without login
+edit /etc/sudoers as root so that the following lines are uncommented (look like this):
+
+`   
+ 
+    %wheel  ALL=(ALL)       ALL        
+                                                                                                                                                       
+    %wheel ALL=(ALL)       NOPASSWD: ALL 
+` 
+
 ### Install and setup GO --> https://echorand.me/posts/golang-setup/
 
 ### Install Git
