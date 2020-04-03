@@ -5,3 +5,4 @@ Welcome to the knowledgebase wiki!
 - OpenShift Baremetal deployment --> https://github.com/openshift-kni/baremetal-deploy/tree/master/ansible-ipi-install
 - Virtual BMC --> https://schmaustech.blogspot.com/2019/06/centralized-vbmc-controller.html
 - Virtualized Install of OpenShift --> https://github.com/redhat-nfvpe/kni-upi-lab/tree/master/tools
+- CNO image references --> https://github.com/openshift/cluster-network-operator/blob/master/manifests/image-references
